@@ -3,6 +3,8 @@ dist
 
 .astro
 
+.pnpm-store/*
+
 # dependencies
 node_modules/
 

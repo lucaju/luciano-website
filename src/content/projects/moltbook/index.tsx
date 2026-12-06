@@ -19,6 +19,14 @@ export const moltbook: ProjectSchema = {
 				moltbook.com/u/guaiamum
 			</Item>
 		</Collection>,
+		<Collection key="conferences" label="Proceedings">
+			<Item type="Conference Paper">
+				[10] Reis, R., Goveia, F., _Frizzera, L._, & Cancian, A. (2026). **[¿Quién le teme al Moltbook? Lo que
+				la conversación en las redes sociales nos dice sobre los agentes de
+				IA](https://actividades.uanl.mx/alaic_monterrey/archivos/libro_resumenes.pdf)**. Libro de Resúmenes.
+				XVIII Congreso de Investigación en Comunicación (ALAIC). ISSN 2179-7617. pp. 1663-1665.
+			</Item>
+		</Collection>,
 		<Collection key="conferences" label="Conferences">
 			<Item type="Conference Paper">
 				Frizzera, L., Salles, J., & Reis, R. (2026).{' '}

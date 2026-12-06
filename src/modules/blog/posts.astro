@@ -5,6 +5,7 @@ import { StripedPattern } from '@/components/pattern/striped-pattern';
 import { BentoGrid, BentoGridItem } from '@/components/ui/bento-grid';
 import { formatDate } from '@/lib/date';
 import { cn } from '@/lib/utils';
+import { getBentoSpans } from './bento-spans';
 
 interface Props {
 	posts: ReadonlyArray<{
@@ -15,24 +16,24 @@ interface Props {
 		rendered?: RenderedContent;
 		filePath?: string;
 	}>;
+	/** Rotates row patterns so pages don't share the same layout. */
+	seed?: number;
 }
 
-const { posts } = Astro.props;
+const { posts, seed = 0 } = Astro.props;
+
+const maxCoverWidth = 900;
+const spans = getBentoSpans(posts.length, seed);
+const spanClass = { 1: 'md:col-span-1', 2: 'md:col-span-2', 3: 'md:col-span-3' } as const;
 ---
 
 <section class="container-fluid py-10">
-	<BentoGrid client:load className="max-w-4xl mx-auto">
+	<BentoGrid className="max-w-4xl mx-auto">
 		{
 			posts.map((post, index) => (
 				<BentoGridItem
 					id={post.id}
-					className={cn(
-						index % 47 === 0
-							? 'md:col-span-3'
-							: index % 7 === 0 || index % 10 === 0
-								? 'md:col-span-2'
-								: 'md:col-span-1'
-					)}
+					className={cn(spanClass[(spans[index] ?? 1) as 1 | 2 | 3])}
 					publishedAt={formatDate(post.data.publishedAt)}
 					title={post.data.title}
 				>
@@ -41,6 +42,7 @@ const { posts } = Astro.props;
 							alt={post.data.coverAlt ?? ''}
 							class="w-full min-h-42 object-cover rounded-lg group-hover/bento:scale-105 group-hover/bento:z-10 transition duration-200"
 							src={post.data.coverImage}
+							width={Math.min(post.data.coverImage.width, maxCoverWidth)}
 						/>
 					) : (
 						<StripedPattern
@@ -53,11 +55,3 @@ const { posts } = Astro.props;
 		}
 	</BentoGrid>
 </section>
-
-<!-- className={cn(
-						post.data.title.length > 90
-							? 'md:col-span-3'
-							: post.data.title.length < 30
-								? 'md:col-span-1'
-								: 'md:col-span-2'
-					)} -->

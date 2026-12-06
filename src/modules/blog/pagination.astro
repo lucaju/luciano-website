@@ -1,0 +1,47 @@
+---
+import type { Page } from 'astro';
+import { buttonVariants } from '@/components/ui/button';
+import { cn } from '@/lib/utils';
+
+interface Props {
+	page: Page;
+}
+
+const { page } = Astro.props;
+
+const pageHref = (n: number) => (n === 1 ? '/blog' : `/blog/${n}`);
+const pageNumbers = Array.from({ length: page.lastPage }, (_, i) => i + 1);
+---
+
+{
+	page.lastPage > 1 && (
+		<nav aria-label="Blog pages" class="container-fluid flex flex-wrap items-center justify-center gap-2 pb-16">
+			{page.url.prev ? (
+				<a href={page.url.prev} class={cn(buttonVariants({ variant: 'outline', size: 'sm' }))}>
+					Previous
+				</a>
+			) : null}
+
+			{pageNumbers.map((n) =>
+				n === page.currentPage ? (
+					<span
+						aria-current="page"
+						class={cn(buttonVariants({ variant: 'ghost', size: 'sm' }), 'pointer-events-none font-semibold')}
+					>
+						{n}
+					</span>
+				) : (
+					<a href={pageHref(n)} class={cn(buttonVariants({ variant: 'ghost', size: 'sm' }))}>
+						{n}
+					</a>
+				),
+			)}
+
+			{page.url.next ? (
+				<a href={page.url.next} class={cn(buttonVariants({ variant: 'outline', size: 'sm' }))}>
+					Next
+				</a>
+			) : null}
+		</nav>
+	)
+}

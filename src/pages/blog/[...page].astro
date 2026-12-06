@@ -1,0 +1,52 @@
+---
+import { getCollection } from 'astro:content';
+import { A, pipe } from '@mobily/ts-belt';
+import type { GetStaticPaths, Page } from 'astro';
+import { StripedPattern } from '@/components/pattern/striped-pattern';
+import Seo from '@/components/seo.astro';
+import RootLayout from '@/layouts/root-layout.astro';
+import Pagination from '@/modules/blog/pagination.astro';
+import PostsCards from '@/modules/blog/posts.astro';
+
+export const getStaticPaths = (async ({ paginate }) => {
+	const posts = pipe(
+		await getCollection('blogCollection'),
+		A.filter((post) => (import.meta.env.PROD ? post.data.status === 'published' : true)),
+		A.sort((a, b) => b.data.publishedAt.getTime() - a.data.publishedAt.getTime()),
+	);
+
+	return paginate(posts, { pageSize: 20 });
+}) satisfies GetStaticPaths;
+
+interface Props {
+	page: Page;
+}
+
+const { page } = Astro.props;
+
+const title = page.currentPage > 1 ? `Blog, page ${page.currentPage}` : 'Blog';
+const description = '';
+---
+
+<RootLayout>
+	<Seo slot="metadata" {title} {description} />
+	{page.url.prev && <link slot="metadata" rel="prev" href={page.url.prev} />}
+	{page.url.next && <link slot="metadata" rel="next" href={page.url.next} />}
+	<div class="relative">
+		<header class="container-fluid pt-32 md:pt-22 lg:pt-24 pb-6 lg:pb-12 text-center">
+			<div class="pb-8 lg:pb-16">
+				<h1 class="text-4xl leading-none sm:text-5xl lg:text-7xl tracking-tight font-bold text-balance">
+					Blog
+				</h1>
+				{page.currentPage > 1 && (
+					<p class="mt-3 text-muted-foreground text-base sm:text-lg lg:text-xl font-light">
+						Page {page.currentPage}
+					</p>
+				)}
+			</div>
+			<StripedPattern className="fixed h-75 w-full top-0 mask-[radial-gradient(300px_circle_at_top,white,transparent)] stroke-[0.3] [stroke-dasharray:8,4] z-[-1]" />
+		</header>
+	</div>
+	<PostsCards posts={page.data} seed={page.currentPage} />
+	<Pagination {page} />
+</RootLayout>

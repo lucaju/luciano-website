@@ -8,18 +8,11 @@ import { dateToISO } from '@/lib/date';
 import { Meta } from '@/modules/blog/meta';
 import '@/styles/blog-posts.css';
 import { Image } from 'astro:assets';
-import type { InferEntrySchema, RenderedContent } from 'astro:content';
+import type { CollectionEntry } from 'astro:content';
 import { render } from 'astro:content';
 
 interface Props {
-	post: {
-		id: string;
-		body?: string;
-		collection: 'blogCollection';
-		data: InferEntrySchema<'blogCollection'>;
-		rendered?: RenderedContent;
-		filePath?: string;
-	};
+	post: CollectionEntry<'blogCollection'>;
 }
 
 const { post } = Astro.props;

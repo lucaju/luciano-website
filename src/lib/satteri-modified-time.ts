@@ -1,7 +1,7 @@
 import { statSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
-import { defineMdastPlugin } from 'satteri';
 import type { MdastVisitorContext } from 'satteri';
+import { defineMdastPlugin } from 'satteri';
 
 interface AstroPluginData {
 	frontmatter: Record<string, unknown>;

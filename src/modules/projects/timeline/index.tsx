@@ -31,7 +31,6 @@ export const Timeline = ({ data }: { data: ProjectSchema[] }) => {
 	const containerRef = useRef<HTMLDivElement>(null);
 	const [height, setHeight] = useState(0);
 
-	// biome-ignore lint/correctness/useExhaustiveDependencies: only needs to run once on mount or when ref changes
 	useEffect(() => {
 		if (ref.current) {
 			const rect = ref.current.getBoundingClientRect();
@@ -65,14 +64,14 @@ export const Timeline = ({ data }: { data: ProjectSchema[] }) => {
 					))}
 				<div
 					style={{ height: `${height}px` }}
-					className="hidden md:block absolute md:left-8 left-8 top-0 overflow-hidden w-[2px] bg-[linear-gradient(to_bottom,var(--tw-gradient-stops))] from-transparent from-0% via-neutral-200 dark:via-neutral-700 to-transparent to-99%  mask-[linear-gradient(to_bottom,transparent_0%,black_10%,black_90%,transparent_100%)]"
+					className="hidden md:block absolute md:left-8 left-8 top-0 overflow-hidden w-0.5 bg-[linear-gradient(to_bottom,var(--tw-gradient-stops))] from-transparent from-0% via-neutral-200 dark:via-neutral-700 to-transparent to-99%  mask-[linear-gradient(to_bottom,transparent_0%,black_10%,black_90%,transparent_100%)]"
 				>
 					<motion.div
 						style={{
 							height: heightTransform,
 							opacity: opacityTransform,
 						}}
-						className="absolute inset-x-0 top-0 w-[2px] bg-linear-to-t from-purple-500 via-blue-500 to-transparent from-0% via-10% rounded-full"
+						className="absolute inset-x-0 top-0 w-0.5 bg-linear-to-t from-purple-500 via-blue-500 to-transparent from-0% via-10% rounded-full"
 					/>
 				</div>
 			</div>
@@ -106,7 +105,9 @@ const Entry = ({ item }: { item: ProjectSchema }) => {
 				</div>
 
 				<div className="hidden md:flex flex-col md:pl-16 -mt-0.5 gap-2">
-					<h2 className="text-xl md:text-4xl font-bold text-neutral-700 dark:text-neutral-300 ">{item.title}</h2>
+					<h2 className="text-xl md:text-4xl font-bold text-neutral-700 dark:text-neutral-300 ">
+						{item.title}
+					</h2>
 					<ItemMetadata key={item.title} item={item} />
 				</div>
 			</div>
@@ -186,7 +187,7 @@ const CopyClipboardMobile = ({ title }: { title: string }) => {
 	const [copied, setCopied] = useState(false);
 	return (
 		<Button
-			className="size-8 mt-0.25 ml-1"
+			className="size-8 mt-px ml-1"
 			onClick={async () => {
 				await navigator.clipboard.writeText(`${window.location.origin}/projects#${slug(title)}`);
 				setCopied(true);
@@ -224,7 +225,9 @@ const ItemMetadata = ({ item }: { item: ProjectSchema }) => {
 	return (
 		<>
 			{item.subTitle && (
-				<h3 className="text-xl font-bold text-neutral-500 dark:text-neutral-500 text-balance">{item.subTitle}</h3>
+				<h3 className="text-xl font-bold text-neutral-500 dark:text-neutral-500 text-balance">
+					{item.subTitle}
+				</h3>
 			)}
 
 			<p className="text-sm md:text-md text-neutral-500 dark:text-neutral-500 ">
@@ -251,7 +254,6 @@ const ItemMetadata = ({ item }: { item: ProjectSchema }) => {
 			{item.extra && (
 				<div className="flex flex-col gap-2 mt-2">
 					{item.extra.map((Extra, index) => (
-						// biome-ignore lint/suspicious/noArrayIndexKey: no need to control the key for dynamic content
 						<div key={index}>{Extra}</div>
 					))}
 				</div>

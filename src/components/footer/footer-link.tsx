@@ -12,7 +12,7 @@ export const FooterLink = ({ label, url }: { label: string; url: string }) => {
 				title={label}
 			>
 				{label}
-				{isExternalLink && <SquareArrowOutUpRight className="inline size-3 mx-1 mb-0.25" />}
+				{isExternalLink && <SquareArrowOutUpRight className="inline size-3 mx-1 mb-px" />}
 			</a>
 		</li>
 	);

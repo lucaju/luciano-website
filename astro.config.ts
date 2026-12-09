@@ -1,8 +1,7 @@
 import { satteri } from '@astrojs/markdown-satteri';
 import mdx from '@astrojs/mdx';
-import partytown from '@astrojs/partytown';
 import react from '@astrojs/react';
-import sitemap from '@astrojs/sitemap';
+import sitemap, { type SitemapItem } from '@astrojs/sitemap';
 import tailwindcss from '@tailwindcss/vite';
 import { defineConfig, envField } from 'astro/config';
 import { getPublishedBlogSitemapEntries } from './src/lib/blog-sitemap-dates';
@@ -10,9 +9,7 @@ import { keepDuplicateImageOriginals } from './src/lib/keep-duplicate-image-orig
 import { satteriModifiedTime } from './src/lib/satteri-modified-time';
 
 const blogEntries = getPublishedBlogSitemapEntries();
-const blogDatesByPath = new Map(
-	blogEntries.map((entry) => [`/blog/${entry.slug}`, entry.publishedAt] as const),
-);
+const blogDatesByPath = new Map(blogEntries.map((entry) => [`/blog/${entry.slug}`, entry.publishedAt] as const));
 const newestBlogDate = blogEntries[0]?.publishedAt;
 
 // https://astro.build/config
@@ -25,7 +22,7 @@ export default defineConfig({
 	integrations: [
 		mdx(),
 		sitemap({
-			serialize(item) {
+			serialize(item: SitemapItem): SitemapItem {
 				const pathname = new URL(item.url).pathname.replace(/\/$/, '') || '/';
 
 				if (pathname === '/') {
@@ -36,7 +33,7 @@ export default defineConfig({
 					return {
 						...item,
 						priority: 0.8,
-						lastmod: newestBlogDate,
+						lastmod: newestBlogDate?.toISOString(),
 						changefreq: undefined,
 					};
 				}
@@ -45,12 +42,12 @@ export default defineConfig({
 					return { ...item, priority: 0.8, lastmod: undefined, changefreq: undefined };
 				}
 
-				const blogPostDate = blogDatesByPath.get(pathname);
+				const blogPostDate = blogDatesByPath.get(pathname as `/blog/${string}`);
 				if (blogPostDate) {
 					return {
 						...item,
 						priority: 0.7,
-						lastmod: blogPostDate,
+						lastmod: blogPostDate.toISOString(),
 						changefreq: undefined,
 					};
 				}
@@ -63,7 +60,6 @@ export default defineConfig({
 			},
 		}),
 		react(),
-		partytown({ config: { forward: ['dataLayer.push'] } }),
 	],
 	markdown: {
 		processor: satteri({

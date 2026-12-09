@@ -4,7 +4,7 @@ const props = Astro.props as Props;
 const measurementId = props.measurementId;
 ---
 
-<script is:inline type="text/partytown" src={`https://www.googletagmanager.com/gtag/js?id=${measurementId}`}></script>
+<script async is:inline src={`https://www.googletagmanager.com/gtag/js?id=${measurementId}`}></script>
 <script is:inline data-ga-measurement-id={measurementId} id="ga-init">
 	const measurementId = document.getElementById('ga-init').getAttribute('data-ga-measurement-id');
 	window.dataLayer = window.dataLayer || [];

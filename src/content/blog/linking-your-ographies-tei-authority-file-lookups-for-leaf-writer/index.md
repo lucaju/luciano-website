@@ -1,6 +1,6 @@
 ---
 title: "Linking Your *-ographies: Developing project-specific TEI Authority File Lookups for LEAF-Writer"
-coverImage: "leaf-writer.png"
+coverImage: "../../projects/leaf-writer/leaf-writer.png"
 coverAlt: "LEAF-Writer interface"
 description: "A workshop on new LEAF-Writer features that let projects connect their own TEI personographies, placeographies, and other authority files to entity lookups."
 publishedAt: 2025-09-15

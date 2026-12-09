@@ -2,7 +2,7 @@
 title: "The LEAF Commons Tool Suite at DH 2026"
 description: "Poster at TEI 2026 in Vancouver presenting the LEAF Commons tool suite: LEAF-Writer, the LEAF Turning Engine, and the Dynamic Table of Contexts."
 publishedAt: 2026-08-10
-coverImage: "leaf-writer.png"
+coverImage: "../../projects/leaf-writer/leaf-writer.png"
 coverAlt: "LEAF-Writer interface"
 status: "published"
 featured: true

@@ -1,6 +1,6 @@
 ---
 title: "MTV: Designing for Multi-Touch Surfaces as Social Reading Environments"
-coverImage: "IMG_3402.jpg"
+coverImage: "../../projects/multi-touch-variorum/mtv-5.jpg"
 coverImageAlt: "Multi-Touch Variorum"
 publishedAt: 2013-08-05
 status: "published"
@@ -49,7 +49,7 @@ Ultimately, too little is known at this point about how Humanists will want to w
 ![Multi-Touch Variorum](./IMG_3386.jpg)
 ![Multi-Touch Variorum](./IMG_3395.jpg)
 ![Multi-Touch Variorum](./IMG_3399.jpg)
-![Multi-Touch Variorum](./IMG_3402.jpg)
+![Multi-Touch Variorum](../../projects/multi-touch-variorum/mtv-5.jpg)
 ![Multi-Touch Variorum](./IMG_3403.jpg)
 ![Multi-Touch Variorum](./IMG_3404.jpg)
 

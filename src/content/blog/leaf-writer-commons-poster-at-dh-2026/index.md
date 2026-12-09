@@ -2,7 +2,7 @@
 title: "LEAF-Writer Commons: An introduction to a lightweight web-based tags-off TEI+RDF"
 description: "Poster at Digital Humanities 2026 introducing LEAF-Writer Commons, a lightweight web-based 'tags-off' TEI+RDF editor that runs in the browser with no account or installation."
 publishedAt: 2026-07-27
-coverImage: "leaf-writer.png"
+coverImage: "../../projects/leaf-writer/leaf-writer.png"
 coverAlt: "LEAF-Writer interface"
 status: "published"
 featured: true

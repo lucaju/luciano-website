@@ -1,6 +1,6 @@
 ---
 title: "Research Map of the Arts, Humanities and Social Sciences"
-coverImage: "layout_feature-e1514655283655.png"
+coverImage: "../../projects/network-research-map/netvis.png"
 description: "The Office of the Vice President (Research) and the Kule Institute for Advanced Study are collaborating to develop a picture of the richness and variety of social sciences, humanities and fine arts (SSHA) research at the University of Alberta. To that end, we developed a digital Research Map (in beta) based on the websites of all SSHA departments and their full-time faculty members."
 publishedAt: 2017-03-21
 status: "published"

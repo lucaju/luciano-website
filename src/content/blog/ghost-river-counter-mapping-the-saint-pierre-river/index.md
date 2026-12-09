@@ -1,6 +1,6 @@
 ---
 title: "Ghost River: counter-mapping the Saint-Pierre River"
-coverImage: "ghost-river.webp"
+coverImage: "../../projects/ghost-river/ghost-river.webp"
 coverAlt: "Ghost River"
 description: "An ethnographic and counter-mapping project about the Saint-Pierre River in Montreal, swallowed by the city's water infrastructure, developed with the Ethnography Lab at Concordia."
 publishedAt: 2020-01-31

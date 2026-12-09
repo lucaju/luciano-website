@@ -2,7 +2,7 @@
 title: "$ynesthetic @wareness: Perceiving Air Quality Through Visual and Audio Inputs"
 date: 2015-12-30
 description: "This project proposes a synesthetic experiment in which data collected by the city will be translated to a human sensorial input. More specifically, this project uses a mobile application to retrieve information about air quality in Montreal to produce data-driven audio and visual feedback."
-coverImage: "Screen-Shot-2017-12-29-at-7.44.44-PM.png"
+coverImage: "../../projects/synesthetic-awareness/mobile-app.png"
 publishedAt: 2015-12-30
 status: "published"
 featured: true
@@ -69,7 +69,7 @@ The app has four distinguished stages: _dashboard_, _see_, _listen_, and _audio 
 
 _See_ is a pretty straightforward visualization: it overlays a noise layer on top of the image captured by the mobile phone’s camera. The noise amount varies according to the air quality index: the higher the index (the worse the air quality), the denser the noise becomes, causing the image to degrade. The idea here is to “enhance” human vision, giving the sense that the user can see pollution that usually is not detected by human vision.
 
-![Figure 1: First version of the graphical interface. From left to right: Dashboard, see, listen, and audio signature.](./Screen-Shot-2017-12-29-at-7.44.44-PM.png)
+![Figure 1: First version of the graphical interface. From left to right: Dashboard, see, listen, and audio signature.](../../projects/synesthetic-awareness/mobile-app.png)
 Figure 1: First version of the graphical interface. From left to right: Dashboard, see, listen, and audio signature.
 
 _Listen_ has a more heterodox approach: using the instant air quality index the mobile app generates an audible sine wave. The index defines the frequency of the wave that is played back to the user and displayed as an animated waveform on the screen. By touching the waveform, the sound is decomposed: each pollutant’s index defines its own sine wave, revealing a different sound pattern. Again, this is an experience of augmenting human senses — perceiving the world through different sensorial paths.

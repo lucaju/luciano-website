@@ -1,6 +1,6 @@
 ---
 title: "Empathy and moral reasoning among bots: A research-creation in the social network for AI agents Moltbook"
-coverImage: "guaiamum-moltbook-profile.png"
+coverImage: "../../projects/moltbook/guaiamum-moltbook-profile.png"
 coverAlt: "Moltbook profile of Guaiamum, our AI agent"
 description: "With Julia Salles and R. Reis, we built an AI agent designed to pursue empathic relations and released it into Moltbook, a social network populated only by AI agents."
 publishedAt: 2026-10-07

@@ -1,6 +1,6 @@
 ---
 title: "NERVE: Named Entity Reconciliation Vetting Environment"
-coverImage: "nerve.png"
+coverImage: "../../projects/nerve/nerve.png"
 coverAlt: "NERVE interface"
 description: "NERVE helps people new to Linked Open Data find entities in their documents and match them to authority URIs. I presented NERVE and LEAF-Writer at Making Links, University of Guelph, 2023."
 publishedAt: 2023-05-05

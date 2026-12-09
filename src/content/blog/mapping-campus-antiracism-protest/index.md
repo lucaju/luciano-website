@@ -1,6 +1,6 @@
 ---
 title: "Mapping Campus Antiracism Protest"
-coverImage: "Mapping-Campus-Antiracism-Protest.png"
+coverImage: "../../projects/mapping-campus-antiracism-protest/mapping-campus-antiracism-protest.png"
 excerpt: "An interactive visualization prototype mapping over 200 antiracism protests across US and Canadian campuses (2012-2016), built with D3.js and Mapbox to analyze student-led activism patterns."
 description: ""
 publishedAt: 2018-09-20

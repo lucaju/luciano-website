@@ -1,6 +1,6 @@
 ---
 title: "NERVE-racking Challenges on XML text editors"
-coverImage: "nerve.png"
+coverImage: "../../projects/nerve/nerve.png"
 coverAlt: "NERVE interface"
 description: "A talk on the challenges of integrating named entity recognition and reconciliation into XML text editors, based on my work on NERVE and LEAF-Writer."
 publishedAt: 2026-01-21

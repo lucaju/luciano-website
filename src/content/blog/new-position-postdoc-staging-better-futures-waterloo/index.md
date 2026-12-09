@@ -1,6 +1,6 @@
 ---
 title: "New position: Postdoctoral Fellow at Staging Better Futures, University of Waterloo"
-coverImage: "sbf-msma.png"
+coverImage: "../../projects/sbf-msma/sbf-msma.png"
 coverAlt: "SBF-MSMA digital archive"
 description: "I joined Staging Better Futures / Mettre en scène de meilleurs avenirs (SBF/MSMA) at the University of Waterloo as a Digital Humanities Postdoctoral Fellow, to design a community-driven digital archive for post-secondary theatre education."
 publishedAt: 2024-08-15

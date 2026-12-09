@@ -1,6 +1,6 @@
 ---
 title: "YouTube Recommendation Scraper: open-source tools for auditing recommendations"
-coverImage: "rankflow.png"
+coverImage: "../../projects/youtube-recommendation-rankflow/rankflow.png"
 coverAlt: "YouTube Recommendation Rankflow visualization"
 description: "The tools I built to collect and visualize YouTube recommendations during the 2018 elections in Ontario, Quebec, and Brazil are now open source."
 publishedAt: 2022-07-30

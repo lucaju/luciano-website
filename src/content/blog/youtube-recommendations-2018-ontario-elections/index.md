@@ -1,6 +1,6 @@
 ---
 title: "YouTube Video Recommendations during 2018 Ontario Elections"
-coverImage: "Youtube-Ontario-Elections-Rankflow-1024x576-e1528383368520.png"
+coverImage: "../../projects/youtube-recommendation-rankflow/rankflow.png"
 coverAlt: "Youtube recommendations - rankflow visualization"
 description: "This study, the first of its kind, has identified the most recommended videos by YouTube for the pre-writ period from April 3 to May 8, 2018. Data was collected through tools developed by Guillaume Chaslot and the Algo Transparency project."
 publishedAt: 2018-06-07

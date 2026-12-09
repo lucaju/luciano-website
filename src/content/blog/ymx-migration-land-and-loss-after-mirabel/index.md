@@ -1,6 +1,6 @@
 ---
 title: "YMX: Migration, Land, and Loss after Mirabel"
-coverImage: "d76876e7-96e9-49a5-a5cf-72e94297706e.jpg"
+coverImage: "../../projects/ymx-migration/ymx.jpg"
 description: "Cheryl Sim's 'YMX' installation explores migration and displacement through Mirabel Airport's history. Using Solari displays and personal narratives, it reveals stories of expropriation, refugee experiences, and unresolved Indigenous land claims, creating a powerful dialogue about borders and belonging."
 publishedAt: 2017-04-01
 status: "published"

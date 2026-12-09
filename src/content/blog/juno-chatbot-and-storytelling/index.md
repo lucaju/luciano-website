@@ -1,6 +1,6 @@
 ---
 title: "Juno Chatbot: creating chatbots for audiovisual storytelling"
-coverImage: "juno-chatbot.png"
+coverImage: "../../projects/juno-chatbot/juno-chatbot.png"
 coverAlt: "Juno Chatbot"
 description: "Juno is a platform for creating conversational agents in audiovisual stories, developed with Julia Salles at Université de Montréal to teach young people about AI. It grew out of the On Chance interactive documentary."
 publishedAt: 2021-05-03

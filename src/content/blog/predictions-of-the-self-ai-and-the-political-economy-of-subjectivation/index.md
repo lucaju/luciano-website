@@ -1,6 +1,6 @@
 ---
 title: "Published: Predictions of the Self: AI and the Political Economy of Subjectivation"
-coverImage: "kaggle4.png"
+coverImage: "../../projects/kaggle/kaggle4.png"
 coverAlt: "Kaggle competitions"
 description: "Published in AoIR Selected Papers of Internet Research, from my AoIR 2024 presentation in Sheffield. The paper argues that machine learning has been built as a prediction of the self, meant to prescribe behaviour."
 publishedAt: 2025-01-02

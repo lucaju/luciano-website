@@ -1,6 +1,6 @@
 ---
 title: "LEAF-Writer wins the 2025 Rahtz Prize for TEI Ingenuity"
-coverImage: "leaf-writer.png"
+coverImage: "../../projects/leaf-writer/leaf-writer.png"
 coverAlt: "LEAF-Writer interface"
 description: "LEAF-Writer, the web-based XML and RDF editor I have been leading development on, received the 2025 Rahtz Prize for TEI Ingenuity from the TEI Consortium."
 publishedAt: 2025-10-06

@@ -1,6 +1,6 @@
 ---
 title: "PhD Dissertation defended"
-coverImage: "kaggle1.png"
+coverImage: "../../projects/kaggle/kaggle1.png"
 coverAlt: "Kaggle homepage"
 description: "I defended my PhD dissertation, Artificial Intelligence and Algorithmic Mediations: Affect, Power, and Subjectivation on Kaggle, at Concordia University. I am grateful to my supervisor, Dr. Fenwick McKelvey, and to my committee."
 publishedAt: 2024-06-17

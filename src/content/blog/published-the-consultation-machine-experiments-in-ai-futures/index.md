@@ -1,6 +1,6 @@
 ---
 title: "Published: The Consultation Machine: Experiments in AI Futures, Literacies and Public Participation"
-coverImage: "the-consultation-machine.png"
+coverImage: "../../projects/the-consultation-machine/the-consultation-machine.png"
 coverAlt: "The Consultation Machine"
 description: "Published open access in Imaginations: Journal of Cross-Cultural Image Studies. The article documents three prototypes for public workshops on AI futures, ending with the Consultation Machine."
 publishedAt: 2026-06-30

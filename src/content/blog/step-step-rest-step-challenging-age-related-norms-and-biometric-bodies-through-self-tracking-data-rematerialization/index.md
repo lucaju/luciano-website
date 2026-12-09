@@ -1,6 +1,6 @@
 ---
 title: "Step, step, rest, step: challenging age-related norms and biometric bodies through self-tracking data-rematerialization"
-coverImage: "Dancing-with-fitbit-image.jpg"
+coverImage: "../../projects/dancing-with-fitbit/dancing-with-fitbit.jpg"
 description: "This paper presents a research-creation project that aimed to explore how the experience of self-tracking and the data retrieved from self-tracking activities could be used to creatively critique the norms and regulatory mechanisms embedded within self-tracking devices and practices as they come to intersect with pressures and injunctions lying on seniors’ bodies. More specifically, we discuss the processes of research and creation involved in the ‘Dancing with Fitbit’ project, oriented by the key question: How can we use data and the lived self-tracking experience to disrupt the biometric bodies produced by self-tracking technologies, as they intersect with ideals of ‘successful aging’? The article presents the processes at stake in the development of the project, so as to highlight how creation and research co-informed each other and to render explicit the tacit knowledge produced and embedded in the interrelated creative processes."
 publishedAt: 2019-12-05
 status: "published"

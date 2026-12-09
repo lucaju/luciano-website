@@ -1,6 +1,6 @@
 ---
 title: "The Linked Editing Academic Framework (LEAF) in the multimodal annotation ecosystem"
-coverImage: "leaf-writer.png"
+coverImage: "../../projects/leaf-writer/leaf-writer.png"
 coverAlt: "LEAF-Writer interface"
 description: "With Diane Jakacki and Susan Brown, we presented how LEAF and LEAF-Writer fit into the wider ecosystem of multimodal annotation for cultural heritage."
 publishedAt: 2024-02-07

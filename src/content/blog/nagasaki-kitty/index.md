@@ -1,6 +1,6 @@
 ---
 title: "Nagasaki Kitty"
-coverImage: "AyakoRED.png"
+coverImage: "../../projects/nagasaki-kitty/ayako.png"
 description: "An educational game that explores the often-overlooked stories of hibakusha (atomic bomb survivors) in post-war Nagasaki, offering a unique perspective on the human impact of war beyond the battlefield."
 publishedAt: "2017-06-30"
 status: "published"

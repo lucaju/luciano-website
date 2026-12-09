@@ -1,6 +1,6 @@
 ---
 title: "Published: Generative AI and the Information Commons: Controversy, Copyright, and Closure"
-coverImage: "us-public-consultation-ai-copyright-netvis-mentions.png"
+coverImage: "../../projects/comparative-ai-policy/us-public-consultation-ai-copyright-netvis-mentions.png"
 coverAlt: "Network visualization of mentions in the US public consultation on AI and copyright"
 description: "Published in Information, Communication & Society with Fenwick McKelvey and Bart Simon. We argue that the information or knowledge commons is a critical concept for understanding the governance of generative AI."
 publishedAt: 2025-09-30

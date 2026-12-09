@@ -1,6 +1,6 @@
 ---
 title: "The Cartography of #TransitReferendum in Vancouver"
-coverImage: "Vancouver_Transit_Debate.png"
+coverImage: "../../projects/tweetosphere-network-explorer/twitter-vis-vancouver-transit-debate.png"
 description: "Between January and may 2015 Metro Vancouver was immersed in a debate about public investments in transit for the next 30 years. The topic became controversial when Mayor’s Council proposed to increase the sales taxes to fund the project, and a referendum was called to decide about the adoption of this new revenue sources for Metro Vancouver transportation."
 publishedAt: 2015-06-15
 status: "published"

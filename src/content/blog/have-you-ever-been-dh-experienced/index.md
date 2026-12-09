@@ -1,6 +1,6 @@
 ---
 title: "Have you ever been DH-experienced"
-coverImage: "DH-Game-Design-for-the-digital-version.png"
+coverImage: "../../projects/dh-experience-the-game/dh-experience-the-game.png"
 description: "A collaborative board game that simulates the experience of Digital Humanities research, where players work together to complete projects while competing against time. Designed to raise awareness of DH work and promote interdisciplinary collaboration, the game challenges players to efficiently gather resources and apply skills to complete research projects before they're published by competing researchers."
 publishedAt: 2014-07-23
 status: "published"
@@ -101,7 +101,7 @@ In his 2005 book _Why Video Games Are Good for Your Soul_, James Paul Gee argues
 
 While play as an exploratory method for producing new knowledge breaks with traditional models of pedagogy (Thomas & Brown, 2007), Christopher Butler points out in his 2012 essay _Playing With Data,_ “play is our first tool for making sense of the world” (p. 32). A game like ours could help both those in the DH community and the general public become more familiar with important interdisciplinary work being done worldwide, and in times of shrinking funding for the humanities, increasing your profile is a good survival strategy for any discipline.
 
-![First iteration on the design for the digital version.](./DH-Game-Design-for-the-digital-version.png) First iteration on the design for the digital version.
+![First iteration on the design for the digital version.](../../projects/dh-experience-the-game/dh-experience-the-game.png) First iteration on the design for the digital version.
 
 ## References
 

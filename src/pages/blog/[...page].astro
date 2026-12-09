@@ -25,7 +25,8 @@ interface Props {
 const { page } = Astro.props;
 
 const title = page.currentPage > 1 ? `Blog, page ${page.currentPage}` : 'Blog';
-const description = '';
+const description =
+	'Writing on critical AI, platform studies, digital humanities, and research software.';
 ---
 
 <RootLayout>

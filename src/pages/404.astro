@@ -10,7 +10,7 @@ const description = "The page you are looking for does't exist.";
 ---
 
 <RootLayout>
-	<Seo slot="metadata" title={title} description={description} />
+	<Seo slot="metadata" title={title} description={description} noIndex noFollow />
 
 	<header class={cn('relative pt-20 sm:pt-40 lg:pt-32')}>
 		<RetroGrid client:load />
@@ -23,6 +23,5 @@ const description = "The page you are looking for does't exist.";
 				</EmptyHeader>
 			</Empty>
 		</div>
-		å
 	</header>
 </RootLayout>

@@ -1,4 +1,5 @@
 ---
+import defaultPortrait from '@/assets/profile_pictures.jpg';
 import { FlickeringGrid } from '@/components/pattern/flickering-grid';
 import Seo from '@/components/seo.astro';
 import { Toc } from '@/components/toc';
@@ -6,7 +7,7 @@ import RootLayout from '@/layouts/root-layout.astro';
 import { dateToISO } from '@/lib/date';
 import { Meta } from '@/modules/blog/meta';
 import '@/styles/blog-posts.css';
-import { Image } from 'astro:assets';
+import { getImage, Image } from 'astro:assets';
 import type { CollectionEntry } from 'astro:content';
 import { render } from 'astro:content';
 
@@ -17,8 +18,64 @@ interface Props {
 const { post } = Astro.props;
 const { Content, headings } = await render(post);
 
-const { title, description, keywords, publishedAt } = post.data;
+const { title, description, keywords, publishedAt, coverImage, coverAlt } = post.data;
 const publishedTime = dateToISO(publishedAt);
+const site = Astro.site ?? new URL('https://lucianofrizzera.com');
+const pageUrl = new URL(`/blog/${post.id}`, site);
+const imageAlt = coverAlt ?? title;
+
+const structuredImage = await getImage({
+	src: coverImage ?? defaultPortrait,
+	width: 1200,
+	height: 630,
+	fit: 'cover',
+	format: 'jpg',
+});
+const structuredImageUrl = new URL(structuredImage.src, site).href;
+
+const jsonLd = [
+	{
+		'@context': 'https://schema.org',
+		'@type': 'BlogPosting',
+		headline: title,
+		description,
+		datePublished: publishedTime,
+		author: {
+			'@type': 'Person',
+			name: 'Luciano Frizzera',
+			url: site.href,
+		},
+		mainEntityOfPage: {
+			'@type': 'WebPage',
+			'@id': pageUrl.href,
+		},
+		image: structuredImageUrl,
+	},
+	{
+		'@context': 'https://schema.org',
+		'@type': 'BreadcrumbList',
+		itemListElement: [
+			{
+				'@type': 'ListItem',
+				position: 1,
+				name: 'Home',
+				item: site.href,
+			},
+			{
+				'@type': 'ListItem',
+				position: 2,
+				name: 'Blog',
+				item: new URL('/blog', site).href,
+			},
+			{
+				'@type': 'ListItem',
+				position: 3,
+				name: title,
+				item: pageUrl.href,
+			},
+		],
+	},
+];
 ---
 
 <RootLayout scrollSmooth>
@@ -27,7 +84,10 @@ const publishedTime = dateToISO(publishedAt);
 		slot="metadata"
 		{description}
 		keywords={keywords}
-		article={{ tags: keywords, publishedTime, authors: [] }}
+		image={coverImage}
+		imageAlt={imageAlt}
+		article={{ tags: keywords, publishedTime, authors: [site.href] }}
+		{jsonLd}
 	/>
 	<div class="relative">
 		<header class="container-fluid pt-32 md:pt-22 lg:pt-24 pb-6 lg:pb-12">

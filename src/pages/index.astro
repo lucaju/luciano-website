@@ -1,18 +1,69 @@
 ---
-import { Image } from 'astro:assets';
+import { getImage, Image } from 'astro:assets';
 import me from '@/assets/profile_pictures.jpg';
 import { Delightful } from '@/components/delightful';
+import { NAVIGATIONS, REPOS, SOCIALS } from '@/components/navigations';
 import { RetroGrid } from '@/components/pattern/retro-grid';
 import Seo from '@/components/seo.astro';
 import RootLayout from '@/layouts/root-layout.astro';
 import { cn } from '@/lib/utils';
 
 const description =
-	'I am an early scholar in Communication Studies and Digital Humanities (DH), with a focus on the intersection of Critical AI, Platform Studies, and Science and Technology Studies (STS). ';
+	'Early scholar in Communication Studies and Digital Humanities focused on Critical AI, Platform Studies, and STS, with a Global South perspective.';
+
+const site = Astro.site ?? new URL('https://lucianofrizzera.com');
+const sameAs = [
+	...SOCIALS.map((item) => item.pathname),
+	...REPOS.map((item) => item.pathname),
+	'https://x.com/lucaju',
+];
+
+const personImage = await getImage({
+	src: me,
+	width: 1200,
+	height: 630,
+	fit: 'cover',
+	format: 'jpg',
+});
+const personImageUrl = new URL(personImage.src, site).href;
+
+const jsonLd = [
+	{
+		'@context': 'https://schema.org',
+		'@type': 'WebSite',
+		name: 'Luciano Frizzera, PhD',
+		url: site.href,
+		description,
+		inLanguage: 'en-CA',
+		potentialAction: {
+			'@type': 'ReadAction',
+			target: NAVIGATIONS.map((item) => new URL(item.pathname, site).href),
+		},
+	},
+	{
+		'@context': 'https://schema.org',
+		'@type': 'Person',
+		name: 'Luciano Frizzera',
+		url: site.href,
+		image: personImageUrl,
+		jobTitle: 'Postdoctoral Research Fellow',
+		description,
+		sameAs,
+		alumniOf: {
+			'@type': 'CollegeOrUniversity',
+			name: 'Concordia University',
+		},
+		worksFor: {
+			'@type': 'Organization',
+			name: 'Social Media Lab, Toronto Metropolitan University',
+			url: 'https://socialmedialab.ca',
+		},
+	},
+];
 ---
 
 <RootLayout>
-	<Seo slot="metadata" {description} />
+	<Seo slot="metadata" {description} {jsonLd} />
 
 	<header class={cn('relative pt-32 sm:pt-40 lg:pt-32')}>
 		<RetroGrid client:load />

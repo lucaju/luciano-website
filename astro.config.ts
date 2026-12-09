@@ -5,6 +5,7 @@ import react from '@astrojs/react';
 import sitemap from '@astrojs/sitemap';
 import tailwindcss from '@tailwindcss/vite';
 import { defineConfig, envField } from 'astro/config';
+import { keepDuplicateImageOriginals } from './src/lib/keep-duplicate-image-originals';
 import { satteriModifiedTime } from './src/lib/satteri-modified-time';
 
 // https://astro.build/config
@@ -36,6 +37,6 @@ export default defineConfig({
 	vite: {
 		// Reduce dev-server noise from Vite/Vite-plugin warnings.
 		// logLevel: 'error',
-		plugins: [tailwindcss()],
+		plugins: [tailwindcss(), keepDuplicateImageOriginals()],
 	},
 });

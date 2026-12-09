@@ -61,9 +61,9 @@ In order to emerge victorious as a group, the players must carefully plan how to
 
 Download the print version:
 
-Instructions and Cards: [DH_game_board](/DH-Experience-Game.pdf)
+Instructions and Cards: [DH_game_board](/attachments/DH-Experience-Game.pdf)
 
-Board: [Download the print version](/DH_game_board.png)
+Board: [Download the print version](/attachments/DH_game_board.pdf)
 
 ## Testing
 
